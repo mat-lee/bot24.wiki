@@ -14,12 +14,10 @@
 
 - [GROBID](https://github.com/kermitt2/grobid) - [WebApp](https://kermitt2-grobid.hf.space/)
 - [Cermine](https://github.com/CeON/CERMINE) 
-- [ParsCit]() 
+- [ParsCit]() - [Neural-ParsCit](https://github.com/WING-NUS/Neural-ParsCit
 - [PDFMiner](https://pypi.org/project/pdfminer/)
- 
+- [PyMuPDF](https://pymupdf.readthedocs.io/en/latest/rag.html)
 
-- ParsCit
-- [Neural-ParsCit](https://github.com/WING-NUS/Neural-ParsCit
 
 #### Startup
 
