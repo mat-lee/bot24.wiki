@@ -1,16 +1,22 @@
 
 ## October
 
+- VSCode
 - [PdfParser](PDFParser)
 - LLMPdfParser
 
-### Publication
+#### VSCode
+
+- https://github.com/microsoft/vscode-python-debugger/issues/158
+- 
+
+#### PDF Publication
 
 - [ChemDataExtractor](https://api.repository.cam.ac.uk/server/api/core/bitstreams/fd6d8f15-592b-4426-8d73-937bb5feba0c/content)
 - [PDF](https://pubs.acs.org/doi/10.1021/acs.jcim.1c01198)
 
 
-#### Packages
+#### PDF Packages
 
 1. [PyMuPDF](https://pymupdf.readthedocs.io/en/latest/rag.html)
 1. [PDFMiner](https://pypi.org/project/pdfminer/)
