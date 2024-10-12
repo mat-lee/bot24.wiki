@@ -7,8 +7,9 @@
 
 #### VSCode
 
+- https://code.visualstudio.com/docs/python/environments
 - https://github.com/microsoft/vscode-python-debugger/issues/158
-- 
+
 
 #### PDF Publication
 
