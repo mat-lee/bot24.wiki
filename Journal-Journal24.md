@@ -3,7 +3,7 @@
 ## October
 
 - VSCode
-- [PDF Python Packages](PDF Python Packages)
+- [PDF Python Packages](pdf_python_packages)
 - [PDF OCR](PDF OCR)
 
 
@@ -18,10 +18,11 @@
 
 #### PDF Python Packages
 
-1. [PyMuPDF](https://pymupdf.readthedocs.io/en/latest/rag.html)
-1. [PDFMiner](https://pdfminersix.readthedocs.io/en/latest/) [PDFMine_pypi](https://pypi.org/project/pdfminer/)
-1. [PDFPlumber](https://github.com/jsvine/pdfplumber) [github]
-1. [GROBID](https://github.com/kermitt2/grobid) - [WebApp](https://kermitt2-grobid.hf.space/)
+1. PyMuPDF - [PyMuPDF](https://pymupdf.readthedocs.io/en/latest/rag.html)
+1. PDFMinerSix [PDFMinerSix](https://pdfminersix.readthedocs.io/en/latest/) [PDFMine_pypi](https://pypi.org/project/pdfminer/)
+1. PDFPlumber - [PDFPlumber](https://github.com/jsvine/pdfplumber) [github]
+1. PyPdf - [pypi](https://pypi.org/project/pypdf/) - [readthedocs](https://pypdf.readthedocs.io/en/stable/#)
+1. Grobid - [GROBID](https://github.com/kermitt2/grobid) - [WebApp](https://kermitt2-grobid.hf.space/)
 
 ### PDF OCR
 
