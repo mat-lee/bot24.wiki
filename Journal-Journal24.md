@@ -1,9 +1,12 @@
 
+
 ## October
 
 - VSCode
-- [PdfParser](PDFParser)
-- LLMPdfParser
+- [PDF Python Packages](PDF Python Packages)
+- [PDF OCR](PDF OCR)
+
+
 
 #### VSCode
 
@@ -16,8 +19,12 @@
 #### PDF Python Packages
 
 1. [PyMuPDF](https://pymupdf.readthedocs.io/en/latest/rag.html)
-1. [PDFMiner](https://pypi.org/project/pdfminer/)
+1. [PDFMiner](https://pdfminersix.readthedocs.io/en/latest/) [PDFMine_pypi](https://pypi.org/project/pdfminer/)
+1. [PDFPlumber](https://github.com/jsvine/pdfplumber) [github]
 1. [GROBID](https://github.com/kermitt2/grobid) - [WebApp](https://kermitt2-grobid.hf.space/)
+
+### PDF OCR
+
 1. [tesseract-ocr](https://tesseract-ocr.github.io/)
 1. [Cermine](https://github.com/CeON/CERMINE) 
 1. [ParsCit]() - [Neural-ParsCit](https://github.com/WING-NUS/Neural-ParsCit)
