@@ -15,10 +15,9 @@
 
 
 
-
 #### PDF Python Packages
 
-1. PyMuPDF - [PyMuPDF](https://pymupdf.readthedocs.io/en/latest/rag.html)
+1. PyMuPDF - [github](https://github.com/pymupdf/) - [docs](https://pymupdf.readthedocs.io/en/latest/) 
 1. PDFMinerSix [PDFMinerSix](https://pdfminersix.readthedocs.io/en/latest/) [PDFMine_pypi](https://pypi.org/project/pdfminer/)
 1. PDFPlumber - [PDFPlumber](https://github.com/jsvine/pdfplumber) [github]
 1. PyPdf - [pypi](https://pypi.org/project/pypdf/) - [docs](https://pypdf.readthedocs.io/en/stable/#) - [github](https://github.com/py-pdf)
