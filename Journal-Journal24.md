@@ -23,7 +23,7 @@
 1. PDFPlumber - [PDFPlumber](https://github.com/jsvine/pdfplumber) [github]
 1. PyPdf - [pypi](https://pypi.org/project/pypdf/) - [docs](https://pypdf.readthedocs.io/en/stable/#) - [github](https://github.com/py-pdf)
 1. Grobid - [GROBID](https://github.com/kermitt2/grobid) - [WebApp](https://kermitt2-grobid.hf.space/)
-
+1. Unstructured 
 
 
 ### PDF OCR
@@ -41,4 +41,6 @@
 #### Startup
 
 - https://www.cambioml.com/
+- https://www.sensible.so/
+- artifex software
 
