@@ -5,7 +5,10 @@
 - VSCode
 - [PDF Python Packages](pdf_python_packages)
 - [PDF OCR](PDF OCR)
-
+- LeetCode
+  - https://www.repcode.io/
+  - neetcode
+  - leetcode
 
 
 #### VSCode
