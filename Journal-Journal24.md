@@ -47,4 +47,5 @@
 - https://www.sensible.so/
 - artifex software
 - https://www.diffbot.com/
+- https://www.patsnap.com/
 
