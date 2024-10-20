@@ -16,6 +16,23 @@
 - https://code.visualstudio.com/docs/python/environments
 - https://github.com/microsoft/vscode-python-debugger/issues/158
 
+```
+{
+    "configurations": [
+        {
+            "name": "Python Debugger: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "program":"$HOME/pf/web/net/n9poly/a.py",
+            "python":"$HOME/anaconda3/envs/p9240604pfuz0701/bin/python",
+            "cwd":"$HOME/pf/web/net/n9poly/"
+        }
+    ]
+}
+```
+
 
 
 #### PDF Python Packages
