@@ -6,6 +6,7 @@
   - https://techblog.nexxwave.eu/benchmark-between-hetzner-digitalocean-linode-vultr-ovh-and-upcloud-january-2023/
   - mialy andriamananjara - https://www.youtube.com/watch?v=z8RN9VxrpJY
 - VSCode
+  - https://donjayamanne.github.io/pythonVSCodeDocs/docs/python-path/
 - [PDF Python Packages](pdf_python_packages)
 - [PDF OCR](PDF OCR)
 - LeetCode
