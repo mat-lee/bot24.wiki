@@ -29,7 +29,8 @@
             "console": "integratedTerminal",
             "program":"$HOME/pf/web/net/n9poly/a.py",
             "python":"$HOME/anaconda3/envs/p9240604pfuz0701/bin/python",
-            "cwd":"$HOME/pf/web/net/n9poly/"
+            "cwd":"$HOME/pf/web/net/n9poly/",
+            "envFile": "${workspaceFolder}/server/.env",
         }
     ]
 }
