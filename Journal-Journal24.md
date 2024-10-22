@@ -42,6 +42,7 @@
 
 #### PDF Python Packages
 
+1. ChainLit - https://github.com/aldensiol/agent-visualiser
 1. PyMuPDF - [github](https://github.com/pymupdf/) - [docs](https://pymupdf.readthedocs.io/en/latest/) 
 1. PyMuPDF-Utilities - [github](https://github.com/pymupdf/PyMuPDF-Utilities)
 1. PDFMinerSix [PDFMinerSix](https://pdfminersix.readthedocs.io/en/latest/) [PDFMine_pypi](https://pypi.org/project/pdfminer/)
