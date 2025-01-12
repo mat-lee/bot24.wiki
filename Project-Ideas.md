@@ -1,6 +1,5 @@
-Reinforcement Learning
- - Game reinforcement learning
-
-Creating an LLM
-
-Kaggle projects
+- Reinforcement Learning
+  - Game reinforcement learning
+- Creating an LLM
+- Kaggle projects
+- Working with Pytorch more
